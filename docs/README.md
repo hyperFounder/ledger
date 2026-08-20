@@ -18,4 +18,4 @@ Tests:
 ```
 
 ## Important
-All events are applied regardless of timestamp, including the 2027 dated ones as the README.md implies all events have already been recorded. A real ledger can store future financial debits but would most likely need an effective date alongside the recorded one.
+All events are applied regardless of timestamp, including the 2027 dated ones, as the README.md implies all events have already been recorded. A real ledger can store future financial debits but would most likely need an effective date alongside the recorded one.
