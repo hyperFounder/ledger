@@ -1,0 +1,12 @@
+WARN Account 'acc-0317': seq 157 claimed by 2 distinct events (all applied, file order within the collision)
+WARN Account 'acc-0017': seq 2 repeats an identical event under a second eventId 'e026682', later copy ignored
+WARN Account 'acc-0145': seq 124 claimed by 2 distinct events (all applied, file order within the collision)
+DROPPED account 'acc-0327': Account 'acc-0327', event 'e041684': event applies to an account with no AccountOpened
+WARN Account 'acc-0138': event 'e807026' appears more than once, later copies ignored
+WARN Account 'acc-0375': seq 29 repeats an identical event under a second eventId 'e442622', later copy ignored
+WARN Account 'acc-0295': seq 2 repeats an identical event under a second eventId 'e984770', later copy ignored
+WARN Account 'acc-0074': event 'e995024' appears more than once, later copies ignored
+WARN Account 'acc-0413', event 'e632498': reversal targets event 'e015483', which was never applied (event skipped)
+DROPPED account 'acc-0232': Account 'acc-0232', event 'e039329': event applies to an account with no AccountOpened
+WARN Account 'acc-0016': seq 138 repeats an identical event under a second eventId 'e851577', later copy ignored
+SUMMARY 0 line(s) skipped, 2 account(s) dropped
