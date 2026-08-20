@@ -5,7 +5,7 @@
 
 ## Running the app
 
-Java 17 and Maven are the only requirements. Maven wrapper is committed, so `./mvnw` works from a clean checkout.
+Java 17 and Maven are the only requirements.
 
 ```bash
 ./run.sh src/test/resources/test_data.json 2>/dev/null   # 498 result lines only (No account opened acc-0232, acc-0327).
@@ -14,7 +14,7 @@ Java 17 and Maven are the only requirements. Maven wrapper is committed, so `./m
 Tests:
 
 ```bash
-./mvnw clean test
+./mvn clean test
 ```
 
 ## Important
