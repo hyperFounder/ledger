@@ -14,7 +14,7 @@ Java 17 and Maven are the only requirements.
 Tests:
 
 ```bash
-./mvn clean test
+mvn clean test
 ```
 
 ## Important
