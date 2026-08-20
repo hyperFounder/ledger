@@ -1,0 +1,9 @@
+Claude
+1. Initial idea was to use calculate sample balance / expected result for eventIds in the README (Ada Lovelace) and use AI to check the result.
+2. Asked ai to return the main functional requirements to make the rules more concise. Originally it returned 20+ complex requirements, and I rejected it. I then asked it to return the most important rules rather than having it in the backend assignment MD.
+3. Asked AI to help define test cases for users. **Manually reviewed logic** for tests in user test package using (grep '"accountId":"acc-0138"' src/test/resources/test_data.json). For example acc-0138 has duplicate seq 17.
+4. Reasoned about how to implement Account class with accountId, firstName, etc, and asked AI to help me check for any flaws in the structure of the model package (how we are defining the structure of an Account with accountId, firstName, etc.)
+5. In the balance logic calculation, Ai returned a HashMap and looped through the hashmap. Rejected this decision and implemented TreeMap with BY_SEQ ordering.
+5. Asked ai to handle exceptions gracefully in the code using an exception package (InconsistentHistoryException factories)
+6. AI actually got the calcuation for acc-0138 WRONG. **Manually reviewed logic** and executed the e807026 event twice. Fix: Put eventid in a Hashset. AccountReplay class (replayOne() method)
+7. AI actually got the calcuation for acc-0017 WRONG. **Manually reviewed logic**. different ids (e526610 and e026682), same timestamp, same credit written "3047.00" and "3047". Fix: sameContent comparison on type, timestamp and normalised value, checked within the seq bucket.
