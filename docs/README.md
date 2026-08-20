@@ -1,3 +1,8 @@
+## Requirements
+
+- A machine with JDK 17
+- Maven installed
+
 ## Running the app
 
 Java 17 and Maven are the only requirements. Maven wrapper is committed, so `./mvnw` works from a clean checkout.
